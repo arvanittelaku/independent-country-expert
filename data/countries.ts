@@ -28,7 +28,7 @@ export const countries: Country[] = [
       "Independent Country Expert coordinates Somalia instructions to specialist experts via Somalia Expert, which provides comprehensive MOJ framework analysis, regional pages, asylum profiles, and CPIN guidance for UK solicitors.",
     ],
     keyProfiles: ["Clan persecution", "Al-Shabaab risk", "FGM", "Mogadishu return (MOJ)", "Minority religions"],
-    outboundUrl: "https://www.somaliaexpert.com",
+    outboundUrl: "https://somaliaexpert.com",
     outboundLabel: "Somalia Expert",
     networkSite: "somaliaexpert.com",
     faqs: [
@@ -57,7 +57,7 @@ export const countries: Country[] = [
       "For comprehensive Nigeria asylum profiles, CPIN analysis, and regional expert evidence guidance, solicitors should consult Nigeria Expert via the network routing below.",
     ],
     keyProfiles: ["LGBTQ+ / SSMPA", "Boko Haram / ISWAP", "IPOB / Biafra", "Witchcraft accusations", "FGM"],
-    outboundUrl: "https://www.nigeriaexpert.com",
+    outboundUrl: "https://nigeriaexpert.com",
     outboundLabel: "Nigeria Expert",
     networkSite: "nigeriaexpert.com",
     faqs: [
@@ -86,7 +86,7 @@ export const countries: Country[] = [
       "Pakistan Country Expert provides comprehensive Pakistan asylum profiles, CPIN guidance, and Ahmadi/blasphemy expert evidence resources for UK solicitors.",
     ],
     keyProfiles: ["Ahmadi persecution", "Blasphemy (s.295-C)", "Honour-based violence", "LGBTQ+", "Political (PTI/TLP)"],
-    outboundUrl: "https://www.pakistancountryexpert.com",
+    outboundUrl: "https://pakistancountryexpert.com",
     outboundLabel: "Pakistan Country Expert",
     networkSite: "pakistancountryexpert.com",
     faqs: [
@@ -115,7 +115,7 @@ export const countries: Country[] = [
       "Afghanistan Country Expert provides specialist Afghanistan asylum profiles, regional analysis, and CPIN guidance for UK immigration solicitors.",
     ],
     keyProfiles: ["Former ANSF/government", "Women's rights", "Hazara minorities", "LGBTQ+", "Journalists"],
-    outboundUrl: "https://www.afghanistancountryexpert.com",
+    outboundUrl: "https://afghanistancountryexpert.com",
     outboundLabel: "Afghanistan Country Expert",
     networkSite: "afghanistancountryexpert.com",
     faqs: [
@@ -144,7 +144,7 @@ export const countries: Country[] = [
       "Albania Expert Witness provides specialist Albania asylum profiles and expert evidence guidance for UK solicitors.",
     ],
     keyProfiles: ["Blood feud (gjakmarrja)", "Trafficking return", "LGBTQ+", "Roma/Egyptian minorities"],
-    outboundUrl: "https://www.albaniaexpertwitness.com",
+    outboundUrl: "https://albaniaexpertwitness.com",
     outboundLabel: "Albania Expert Witness",
     networkSite: "albaniaexpertwitness.com",
     faqs: [
@@ -173,7 +173,7 @@ export const countries: Country[] = [
       "Africa Expert Witness provides Horn of Africa specialist coverage including Eritrea country condition reports for UK immigration tribunals.",
     ],
     keyProfiles: ["Indefinite national service", "Draft evasion", "Political persecution", "Religious minorities"],
-    outboundUrl: "https://www.africaexpertwitness.com/countries/eritrea",
+    outboundUrl: "https://africaexpertwitness.com/countries/eritrea",
     outboundLabel: "Africa Expert Witness: Eritrea",
     networkSite: "africaexpertwitness.com",
     faqs: [
@@ -202,7 +202,7 @@ export const countries: Country[] = [
       "Africa Expert Witness provides Ethiopia specialist country condition reports for UK immigration solicitors.",
     ],
     keyProfiles: ["Tigray conflict", "Oromo persecution", "Political opposition", "LGBTQ+", "Ethnic minorities"],
-    outboundUrl: "https://www.africaexpertwitness.com/countries/ethiopia",
+    outboundUrl: "https://africaexpertwitness.com/countries/ethiopia",
     outboundLabel: "Africa Expert Witness: Ethiopia",
     networkSite: "africaexpertwitness.com",
     faqs: [
@@ -231,7 +231,7 @@ export const countries: Country[] = [
       "Africa Expert Witness provides Sudan specialist country condition reports for UK immigration tribunals.",
     ],
     keyProfiles: ["Darfur", "Post-2023 conflict", "Political persecution", "Ethnic minorities", "Women's rights"],
-    outboundUrl: "https://www.africaexpertwitness.com/countries/sudan",
+    outboundUrl: "https://africaexpertwitness.com/countries/sudan",
     outboundLabel: "Africa Expert Witness: Sudan",
     networkSite: "africaexpertwitness.com",
     faqs: [
@@ -260,7 +260,7 @@ export const countries: Country[] = [
       "Africa Expert Witness provides Southern Africa specialist coverage including Zimbabwe country condition reports.",
     ],
     keyProfiles: ["Political / MDC opposition", "LGBTQI+", "Human rights defenders", "Diaspora activism risk"],
-    outboundUrl: "https://www.africaexpertwitness.com/countries/zimbabwe",
+    outboundUrl: "https://africaexpertwitness.com/countries/zimbabwe",
     outboundLabel: "Africa Expert Witness: Zimbabwe",
     networkSite: "africaexpertwitness.com",
     faqs: [
@@ -289,7 +289,7 @@ export const countries: Country[] = [
       "South Asia Expert provides India specialist country condition reports and asylum profile guidance for UK solicitors.",
     ],
     keyProfiles: ["Muslim / Hindutva targeting", "Sikh / Khalistan", "Caste discrimination", "Christian minorities"],
-    outboundUrl: "https://www.southasiaexpert.com/countries/india",
+    outboundUrl: "https://southasiaexpert.com", // country pages redirect to the homepage
     outboundLabel: "South Asia Expert: India",
     networkSite: "southasiaexpert.com",
     faqs: [
@@ -318,7 +318,7 @@ export const countries: Country[] = [
       "South Asia Expert provides Bangladesh specialist country condition reports for UK immigration tribunals.",
     ],
     keyProfiles: ["BNP/AL political persecution", "Hindu minorities", "LGBTQ+", "Gender-based violence"],
-    outboundUrl: "https://www.southasiaexpert.com/countries/bangladesh",
+    outboundUrl: "https://southasiaexpert.com", // country pages redirect to the homepage
     outboundLabel: "South Asia Expert: Bangladesh",
     networkSite: "southasiaexpert.com",
     faqs: [
@@ -347,9 +347,10 @@ export const countries: Country[] = [
       "Independent Country Expert coordinates Iraq instructions to network specialists with Middle East expertise. Contact us for routing to the appropriate jurisdiction-specific expert.",
     ],
     keyProfiles: ["Sectarian persecution", "Former Ba'athists", "LGBTQ+", "Yazidi/Christian minorities", "Western association"],
-    outboundUrl: "https://www.africaexpertwitness.com/countries/iraq",
-    outboundLabel: "Africa Expert Witness: Iraq",
-    networkSite: "africaexpertwitness.com",
+    // Previously https://www.africaexpertwitness.com/countries/iraq (404 - Iraq is not on the Africa site).
+    outboundUrl: "https://menaexpertwitness.com/countries/iraq",
+    outboundLabel: "MENA Expert Witness: Iraq",
+    networkSite: "menaexpertwitness.com",
     faqs: [
       {
         question: "What Iraq asylum profiles require independent expert evidence?",

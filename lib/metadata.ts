@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { fitDescription, fitTitle } from "./fit";
 import { SITE_URL } from "./constants";
 
 const OG_IMAGE_ALT =
@@ -25,8 +26,12 @@ export function createMetadata({
   follow?: boolean;
 }): Metadata {
   const url = `${SITE_URL}${path}`;
+  // "Page | Brand" when it fits in 60 characters, otherwise shortened at a natural break (a trailing "| …"
+  // segment or list item); descriptions fitted to 110–155 characters.
+  title = fitTitle(title, "fit");
+  description = fitDescription(description);
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: {
       canonical: url,

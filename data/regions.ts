@@ -27,7 +27,7 @@ export const regions: Region[] = [
       "Tribunals increasingly scrutinise generic 'Africa' expert reports that lack jurisdiction-specific methodology. Network routing ensures solicitors instruct experts with genuine field expertise in the relevant country.",
     ],
     subRegions: ["Horn of Africa", "West Africa", "East Africa", "Southern Africa"],
-    outboundUrl: "https://www.africaexpertwitness.com",
+    outboundUrl: "https://africaexpertwitness.com",
     outboundLabel: "Africa Expert Witness",
     faqs: [
       {
@@ -55,7 +55,7 @@ export const regions: Region[] = [
       "Regional experts must address internal relocation arguments, which the Home Office deploys heavily across South Asian countries citing major urban centres. Profile-specific analysis of whether persecutors have national reach is critical to effective expert evidence.",
     ],
     subRegions: ["Pakistan", "India", "Bangladesh", "Sri Lanka", "Nepal"],
-    outboundUrl: "https://www.southasiaexpert.com",
+    outboundUrl: "https://southasiaexpert.com",
     outboundLabel: "South Asia Expert",
     faqs: [
       {
@@ -83,7 +83,7 @@ export const regions: Region[] = [
       "Article 15(c) subsidiary protection and Article 3 return risk frameworks frequently apply alongside Refugee Convention persecution analysis in this region. Experts must maintain independence under CPR Part 35 across all frameworks.",
     ],
     subRegions: ["Afghanistan", "Iraq", "Iran", "Syria", "Yemen"],
-    outboundUrl: "https://www.afghanistancountryexpert.com",
+    outboundUrl: "https://afghanistancountryexpert.com",
     outboundLabel: "Afghanistan Country Expert",
     faqs: [
       {
@@ -111,7 +111,7 @@ export const regions: Region[] = [
       "EU accession progress and changing country conditions in the Western Balkans require experts with dated primary sources. Internal relocation to capital cities is frequently contested and requires profile-specific analysis.",
     ],
     subRegions: ["Albania", "Kosovo", "Serbia", "North Macedonia", "Bosnia"],
-    outboundUrl: "https://www.albaniaexpertwitness.com",
+    outboundUrl: "https://albaniaexpertwitness.com",
     outboundLabel: "Albania Expert Witness",
     faqs: [
       {

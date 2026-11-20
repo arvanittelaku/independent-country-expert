@@ -7,7 +7,7 @@ import { createMetadata } from "@/lib/metadata";
 import { SITE_NAME, SITE_URL } from "@/lib/constants";
 
 export const metadata = createMetadata({
-  title: "Blog | Independent Country Expert",
+  title: "Country Expert Evidence Blog",
   description:
     "Articles for practitioners on assessing digital open source country information, source currency and scope, and instructing independent country experts.",
   path: "/blog",

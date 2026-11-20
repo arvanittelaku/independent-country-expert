@@ -9,6 +9,15 @@ import { images } from "@/lib/images";
 import { expertiseAreas } from "@/data/expertise-areas";
 import { countries } from "@/data/countries";
 import { caseTypes } from "@/data/case-types";
+import { createMetadata } from "@/lib/metadata";
+
+// The homepage had no canonical (it only inherited the layout title and description).
+export const metadata = createMetadata({
+  title: "Independent Country Expert | Asylum Expert Witness Reports",
+  description:
+    "Independent country expert witness reports for immigration and asylum tribunals, serving solicitors and Legal Aid practitioners: state protection, internal relocation and CPIN challenges.",
+  path: "",
+});
 
 const PILLARS = [
   {

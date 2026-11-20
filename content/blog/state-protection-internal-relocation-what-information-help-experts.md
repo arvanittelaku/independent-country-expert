@@ -1,4 +1,5 @@
 ---
+seoTitle: "Information That Helps Experts Assess State Protection"
 title: "What Information Can Help a Country Expert Assess State Protection and Internal Relocation"
 description: "What solicitors can give a country expert when state protection or internal relocation is in issue: profile, location, proposed relocation area, documents and focused questions."
 date: "2026-10-08"

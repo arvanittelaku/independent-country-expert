@@ -49,7 +49,7 @@ const EXPERTISE_MATRIX: Record<
     external: [
       {
         label: "Persecution expert witness UK",
-        href: "https://www.persecutionexpert.com",
+        href: "https://persecutionexpert.com",
         external: true,
       },
     ],
@@ -60,7 +60,7 @@ const EXPERTISE_MATRIX: Record<
     external: [
       {
         label: "Persecution expert witness UK",
-        href: "https://www.persecutionexpert.com",
+        href: "https://persecutionexpert.com",
         external: true,
       },
     ],
@@ -71,7 +71,7 @@ const EXPERTISE_MATRIX: Record<
     external: [
       {
         label: "Immigration expert reports UK",
-        href: "https://www.immigrationexpertreports.com",
+        href: "https://immigrationexpertreports.com",
         external: true,
       },
     ],
@@ -82,7 +82,7 @@ const EXPERTISE_MATRIX: Record<
     external: [
       {
         label: "Immigration expert witnesses UK",
-        href: "https://www.immigrationexpertwitnesses.com",
+        href: "https://immigrationexpertwitnesses.com",
         external: true,
       },
     ],
@@ -93,7 +93,7 @@ const EXPERTISE_MATRIX: Record<
     external: [
       {
         label: "Human rights expert witness UK",
-        href: "https://www.humanrightsexperts.com",
+        href: "https://humanrightsexperts.com",
         external: true,
       },
     ],
@@ -108,7 +108,7 @@ const EXPERTISE_MATRIX: Record<
     external: [
       {
         label: "Oral evidence at tribunal (witness hub)",
-        href: "https://www.immigrationexpertwitnesses.com/oral-evidence",
+        href: "https://immigrationexpertwitnesses.com/oral-evidence",
         external: true,
       },
     ],

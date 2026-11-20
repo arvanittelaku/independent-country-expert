@@ -121,19 +121,20 @@ export default function CpinCountryGuidancePage() {
         </p>
         <ul className="mt-4 space-y-2 text-[#364142]">
           <li>
-            <a href="https://www.somaliaexpert.com/moj-country-guidance" target="_blank" rel="noopener noreferrer" className="text-[#406383] hover:underline">
+            <a href="https://somaliaexpert.com/moj-country-guidance" target="_blank" rel="noopener noreferrer" className="text-[#406383] hover:underline">
               Somalia MOJ Country Guidance
             </a>{" "}
             (Somalia Expert)
           </li>
           <li>
-            <a href="https://www.pakistancountryexpert.com/cpin-country-guidance" target="_blank" rel="noopener noreferrer" className="text-[#406383] hover:underline">
-              Pakistan CPIN & MN Country Guidance
+            {/* Previously linked to https://www.pakistancountryexpert.com/cpin-country-guidance, which returns 404. */}
+            <a href="https://pakistancountryexpert.com" target="_blank" rel="noopener noreferrer" className="text-[#406383] hover:underline">
+              Pakistan country expert evidence
             </a>{" "}
             (Pakistan Country Expert)
           </li>
           <li>
-            <a href="https://www.nigeriaexpert.com/cpin-country-guidance" target="_blank" rel="noopener noreferrer" className="text-[#406383] hover:underline">
+            <a href="https://nigeriaexpert.com/cpin-country-guidance" target="_blank" rel="noopener noreferrer" className="text-[#406383] hover:underline">
               Nigeria CPIN & Country Guidance
             </a>{" "}
             (Nigeria Expert)

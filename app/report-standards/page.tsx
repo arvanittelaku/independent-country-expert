@@ -101,7 +101,7 @@ export default function ReportStandardsPage() {
           </Link>
           . For report methodology standards across the network, visit{" "}
           <a
-            href="https://www.immigrationexpertreports.com"
+            href="https://immigrationexpertreports.com"
             target="_blank"
             rel="noopener noreferrer"
             className="font-semibold text-[#406383] hover:underline"

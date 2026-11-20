@@ -5,18 +5,18 @@ export type BreadcrumbItem = { name: string; href?: string };
 
 const NETWORK_SITES = [
   "https://www.linkedin.com/company/IndependentCountryExpert",
-  "https://www.somaliaexpert.com",
-  "https://www.nigeriaexpert.com",
-  "https://www.pakistancountryexpert.com",
-  "https://www.afghanistancountryexpert.com",
-  "https://www.albaniaexpertwitness.com",
-  "https://www.africaexpertwitness.com",
-  "https://www.southasiaexpert.com",
-  "https://www.southasiareports.com",
-  "https://www.persecutionexpert.com",
-  "https://www.humanrightsexperts.com",
-  "https://www.immigrationexpertwitnesses.com",
-  "https://www.immigrationexpertreports.com",
+  "https://somaliaexpert.com",
+  "https://nigeriaexpert.com",
+  "https://pakistancountryexpert.com",
+  "https://afghanistancountryexpert.com",
+  "https://albaniaexpertwitness.com",
+  "https://africaexpertwitness.com",
+  "https://southasiaexpert.com",
+  "https://southasiareports.com",
+  "https://persecutionexpert.com",
+  "https://humanrightsexperts.com",
+  "https://immigrationexpertwitnesses.com",
+  "https://immigrationexpertreports.com",
 ];
 
 export function faqSchema(faqs: FAQ[]) {
